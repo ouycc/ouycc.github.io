@@ -1,4 +1,4 @@
-# 尹晨 · Personal Portfolio
+# Personal Portfolio
 
 > 大模型 Agent、后训练与评测方向的研究与工程实践。
 
