@@ -1,0 +1,28 @@
+{
+  "currentResearch": [
+    {
+      "lab": "ByteDance",
+      "emoji": "🎯",
+      "focus": "AI Data & Security · Seed Model-Foundation Model",
+      "link": "https://www.bytedance.com/"
+    },
+    {
+      "lab": "Beijing Academy of Artificial Intelligence (BAAI)",
+      "emoji": "🤖",
+      "focus": "System Intelligence Group",
+      "link": "https://www.baai.ac.cn/"
+    },
+    {
+      "lab": "TeleAI",
+      "emoji": "📡",
+      "focus": "Xingchen General AI Lab",
+      "link": "https://www.teleai.com.cn/"
+    },
+    {
+      "lab": "ChangXin Memory Technologies",
+      "emoji": "💾",
+      "focus": "AI Department",
+      "link": "https://www.cxmt.com/"
+    }
+  ]
+}

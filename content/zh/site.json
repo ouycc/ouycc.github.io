@@ -1,0 +1,91 @@
+{
+  "_comment": "尹晨的中文作品集配置",
+
+  "template": "terminal",
+  "components": {},
+  "sections": [
+    "hero", "bio", "newsDisplay", "selectedPublications",
+    "journey", "skills", "accomplishments", "contact", "footer"
+  ],
+
+  "name": {
+    "full": "尹晨",
+    "first": "晨",
+    "nickname": "尹晨",
+    "last": "尹",
+    "display": "尹晨",
+    "authorVariants": ["尹晨", "Chen Yin", "Yin Chen", "Chen Yin et al."]
+  },
+
+  "title": "尹晨 — 大模型算法工程师",
+  "tagline": "大模型算法工程师，专注 Agent、后训练与评测——把轨迹变成训练信号，把 BadCase 变成下一轮迭代。",
+  "avatar": "avatar.svg",
+
+  "terminal": {
+    "username": "ouycc",
+    "rotatingSubtitles": [
+      "研究大模型 Agent 后训练",
+      "开展 GRPO 强化学习训练",
+      "设计沙盒化评测集与验证环境",
+      "治理与合成 Agent 轨迹数据",
+      "对 BadCase 做根因归因",
+      "研究频谱专家混合与持续学习"
+    ],
+    "skills": [
+      { "name": "Python", "icon": "FaCode" },
+      { "name": "PyTorch", "icon": "FaBrain" },
+      { "name": "HuggingFace", "icon": "FaHeart" },
+      { "name": "LoRA / 全参 SFT", "icon": "FaCodeBranch" },
+      { "name": "GRPO", "icon": "FaChartBar" },
+      { "name": "Megatron-LM", "icon": "FaProjectDiagram" },
+      { "name": "VERL · vLLM", "icon": "FaRocket" },
+      { "name": "FSDP · Ray", "icon": "FaBolt" },
+      { "name": "Agent / Tool Calling", "icon": "FaRobot" },
+      { "name": "MCP · FastMCP", "icon": "FaTerminal" },
+      { "name": "RAG · 混合检索", "icon": "FaDatabase" },
+      { "name": "LLM-as-Judge", "icon": "FaStar" },
+      { "name": "Docker 沙盒", "icon": "FaFolder" }
+    ],
+    "timezone": "Asia/Shanghai"
+  },
+
+  "contact": {
+    "email": "yinchen@stu.ahu.edu.cn",
+    "academicEmail": "yinchen@stu.ahu.edu.cn",
+    "hiringEmail": "yinchen@stu.ahu.edu.cn",
+    "location": "中国 · 合肥"
+  },
+
+  "social": {
+    "github": "https://github.com/ouycc",
+    "linkedin": "",
+    "medium": "",
+    "googleScholar": "",
+    "twitter": "",
+    "youtube": "",
+    "bilibili": "",
+    "zhihu": "",
+    "csdn": "",
+    "blog": "",
+    "email": "mailto:yinchen@stu.ahu.edu.cn"
+  },
+
+  "pets": [],
+
+  "features": {
+    "publications": true,
+    "projects": true,
+    "articles": false,
+    "experience": true,
+    "news": true,
+    "pets": false,
+    "guide": false
+  },
+
+  "heroSocialIcons": [
+    { "platform": "github", "icon": "FaGithub", "label": "GitHub", "color": "#88c0d0" },
+    { "platform": "email", "icon": "FaEnvelope", "label": "Email", "color": "#ebcb8b" }
+  ],
+
+  "selectedPublicationIds": ["cvpr2026-spectral-moe", "prcv2025-csp-sam", "ccbr2025-mspd-sam"]
+}

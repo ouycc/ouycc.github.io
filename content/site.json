@@ -1,0 +1,91 @@
+{
+  "_comment": "Chen Yin's portfolio — edit values below, then run: npm run dev",
+
+  "template": "terminal",
+  "components": {},
+  "sections": [
+    "hero", "bio", "newsDisplay", "selectedPublications",
+    "journey", "skills", "accomplishments", "contact", "footer"
+  ],
+
+  "name": {
+    "full": "Chen Yin",
+    "first": "Chen",
+    "nickname": "Chen",
+    "last": "Yin",
+    "display": "Chen Yin",
+    "authorVariants": ["Chen Yin", "Yin Chen", "Chen Yin et al.", "尹晨"]
+  },
+
+  "title": "Chen Yin — LLM Algorithm Engineer",
+  "tagline": "LLM algorithm engineer working on agents, post-training, and evaluation — turning trajectories into training signal and bad cases into the next iteration.",
+  "avatar": "avatar.svg",
+
+  "terminal": {
+    "username": "ouycc",
+    "rotatingSubtitles": [
+      "post-train LLM agents with SFT & GRPO",
+      "scale reinforcement learning with GRPO",
+      "design sandboxed evaluation suites",
+      "curate and synthesize agent trajectories",
+      "trace bad cases to their root causes",
+      "research spectral mixture-of-experts"
+    ],
+    "skills": [
+      { "name": "Python", "icon": "FaCode" },
+      { "name": "PyTorch", "icon": "FaBrain" },
+      { "name": "HuggingFace", "icon": "FaHeart" },
+      { "name": "LoRA / Full SFT", "icon": "FaCodeBranch" },
+      { "name": "GRPO", "icon": "FaChartBar" },
+      { "name": "Megatron-LM", "icon": "FaProjectDiagram" },
+      { "name": "VERL · vLLM", "icon": "FaRocket" },
+      { "name": "FSDP · Ray", "icon": "FaBolt" },
+      { "name": "Agent / Tool Calling", "icon": "FaRobot" },
+      { "name": "MCP · FastMCP", "icon": "FaTerminal" },
+      { "name": "RAG · Hybrid Search", "icon": "FaDatabase" },
+      { "name": "LLM-as-Judge", "icon": "FaStar" },
+      { "name": "Docker Sandbox", "icon": "FaFolder" }
+    ],
+    "timezone": "Asia/Shanghai"
+  },
+
+  "contact": {
+    "email": "yinchen@stu.ahu.edu.cn",
+    "academicEmail": "yinchen@stu.ahu.edu.cn",
+    "hiringEmail": "yinchen@stu.ahu.edu.cn",
+    "location": "Hefei, China"
+  },
+
+  "social": {
+    "github": "https://github.com/ouycc",
+    "linkedin": "",
+    "medium": "",
+    "googleScholar": "",
+    "twitter": "",
+    "youtube": "",
+    "bilibili": "",
+    "zhihu": "",
+    "csdn": "",
+    "blog": "",
+    "email": "mailto:yinchen@stu.ahu.edu.cn"
+  },
+
+  "pets": [],
+
+  "features": {
+    "publications": true,
+    "projects": true,
+    "articles": false,
+    "experience": true,
+    "news": true,
+    "pets": false,
+    "guide": false
+  },
+
+  "heroSocialIcons": [
+    { "platform": "github", "icon": "FaGithub", "label": "GitHub", "color": "#88c0d0" },
+    { "platform": "email", "icon": "FaEnvelope", "label": "Email", "color": "#ebcb8b" }
+  ],
+
+  "selectedPublicationIds": ["cvpr2026-spectral-moe", "prcv2025-csp-sam", "ccbr2025-mspd-sam"]
+}

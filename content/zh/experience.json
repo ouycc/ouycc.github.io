@@ -1,0 +1,73 @@
+{
+  "education": {
+    "courses": [
+      {
+        "course": "计算机科学与技术 · 硕士",
+        "institution": "安徽大学",
+        "year": "2024 – 2027"
+      },
+      {
+        "course": "数据科学与大数据技术 · 本科",
+        "institution": "海南师范大学",
+        "year": "2020 – 2024"
+      }
+    ]
+  },
+  "reviewing": [],
+  "timeline": [
+    {
+      "title": "数据技术实习生",
+      "company": "字节跳动",
+      "companyUrl": "https://www.bytedance.com/",
+      "location": "AI 数据与安全 · Seed Model-Foundation Model",
+      "start": "2026-10-01",
+      "category": "industry",
+      "roleType": "mle",
+      "highlights": []
+    },
+    {
+      "title": "Agent 算法实习生",
+      "company": "北京智源人工智能研究院",
+      "companyUrl": "https://www.baai.ac.cn/",
+      "location": "系统智能研究组",
+      "start": "2026-07-01",
+      "end": "2026-10-01",
+      "category": "industry",
+      "roleType": "mle",
+      "highlights": []
+    },
+    {
+      "title": "LLM 算法实习生",
+      "company": "中国电信人工智能研究院",
+      "companyUrl": "https://www.teleai.com.cn/",
+      "location": "TeleAI · 星辰通用 AI 实验室",
+      "start": "2026-04-01",
+      "end": "2026-07-01",
+      "category": "industry",
+      "roleType": "mle",
+      "highlights": []
+    },
+    {
+      "title": "AI 算法实习生",
+      "company": "长鑫存储",
+      "companyUrl": "https://www.cxmt.com/",
+      "location": "AI 部门",
+      "start": "2025-11-01",
+      "end": "2026-03-01",
+      "category": "industry",
+      "roleType": "mle",
+      "highlights": []
+    },
+    {
+      "title": "跨域持续学习研究",
+      "company": "安徽大学",
+      "companyUrl": "https://www.ahu.edu.cn/",
+      "location": "人工智能学院",
+      "start": "2025-09-01",
+      "end": "2025-12-01",
+      "category": "research",
+      "roleType": "research",
+      "highlights": []
+    }
+  ]
+}

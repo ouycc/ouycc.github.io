@@ -1,0 +1,91 @@
+[
+  {
+    "type": "work",
+    "badge": "Internship",
+    "icon": "FaBriefcase",
+    "iconColor": "cyan.500",
+    "title": "Joined ByteDance · AI Data & Security",
+    "description": "Started as a Data Technology Intern on the Seed Model-Foundation Model business line, working on LLM data and post-training.",
+    "date": "Oct 2026",
+    "sortDate": "2026-10-12",
+    "links": [
+      { "text": "bytedance.com", "url": "https://www.bytedance.com/", "icon": "FaGlobe" }
+    ]
+  },
+  {
+    "type": "release",
+    "badge": "Open Source",
+    "icon": "FaRocket",
+    "iconColor": "green.500",
+    "title": "Open-sourced EvoTrace: post-training a Text-to-SQL agent",
+    "description": "An end-to-end SFT + GRPO pipeline on Agent Lightning, VERL, vLLM and FSDP, improving execution accuracy on the BIRD held-out set from 14.86% to 26.86%.",
+    "date": "Sep 2026",
+    "sortDate": "2026-09-01",
+    "links": [
+      { "text": "github.com/ouycc/EvoTrace", "url": "https://github.com/ouycc/EvoTrace", "icon": "FaGithub" }
+    ]
+  },
+  {
+    "type": "work",
+    "badge": "Internship",
+    "icon": "FaBriefcase",
+    "iconColor": "purple.500",
+    "title": "Joined BAAI · System Intelligence Group",
+    "description": "Served as an Agent Algorithm Intern in the System Intelligence Group from July to October 2026.",
+    "date": "Jul 2026",
+    "sortDate": "2026-07-15",
+    "links": [
+      { "text": "baai.ac.cn", "url": "https://www.baai.ac.cn/", "icon": "FaGlobe" }
+    ]
+  },
+  {
+    "type": "publication",
+    "badge": "CVPR 2026",
+    "icon": "FaFileAlt",
+    "iconColor": "blue.500",
+    "title": "First-author paper accepted to CVPR 2026",
+    "description": "Spectral Mixture-of-Experts for Continual Learning — a parameter-efficient continual-learning framework with spectral experts, a dual online–offline router, and dynamic consistency projection.",
+    "date": "2026",
+    "sortDate": "2026-06-01",
+    "links": [
+      { "text": "github.com/ouycc/Spectral_MoE", "url": "https://github.com/ouycc/Spectral_MoE", "icon": "FaGithub" }
+    ]
+  },
+  {
+    "type": "work",
+    "badge": "Internship",
+    "icon": "FaBriefcase",
+    "iconColor": "cyan.500",
+    "title": "Joined TeleAI · Xingchen General AI Lab",
+    "description": "Served as an LLM Algorithm Intern at the Xingchen General AI Lab of TeleAI from April to July 2026.",
+    "date": "Apr 2026",
+    "sortDate": "2026-04-01",
+    "links": [
+      { "text": "teleai.com.cn", "url": "https://www.teleai.com.cn/", "icon": "FaGlobe" }
+    ]
+  },
+  {
+    "type": "work",
+    "badge": "Internship",
+    "icon": "FaBriefcase",
+    "iconColor": "cyan.500",
+    "title": "Joined ChangXin Memory Technologies · AI Department",
+    "description": "Served as an AI Algorithm Intern in the AI Department from November 2025 to March 2026.",
+    "date": "Nov 2025",
+    "sortDate": "2025-11-03",
+    "links": [
+      { "text": "cxmt.com", "url": "https://www.cxmt.com/", "icon": "FaGlobe" }
+    ]
+  },
+  {
+    "type": "publication",
+    "badge": "PRCV · CCBR",
+    "icon": "FaFileAlt",
+    "iconColor": "blue.500",
+    "title": "Two first-author papers accepted to PRCV 2025 and CCBR 2025 (Oral)",
+    "description": "CSP-SAM: CNN-Enhanced and Self-Prompting SAM for Ultrasound Anatomical Structure Segmentation (PRCV 2025), and MSPD-SAM: A Prompt-Free Framework for Cardiac Segmentation using Multi-Scale Adapters and Parallel Decoding (CCBR 2025, Oral).",
+    "date": "2025",
+    "sortDate": "2025-10-15",
+    "links": []
+  }
+]

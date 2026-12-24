@@ -1,0 +1,73 @@
+{
+  "education": {
+    "courses": [
+      {
+        "course": "M.Sc. in Computer Science & Technology",
+        "institution": "Anhui University",
+        "year": "2024 – 2027"
+      },
+      {
+        "course": "B.Sc. in Data Science & Big Data Technology",
+        "institution": "Hainan Normal University",
+        "year": "2020 – 2024"
+      }
+    ]
+  },
+  "reviewing": [],
+  "timeline": [
+    {
+      "title": "Data Technology Intern",
+      "company": "ByteDance",
+      "companyUrl": "https://www.bytedance.com/",
+      "location": "AI Data & Security · Seed Model-Foundation Model",
+      "start": "2026-10-01",
+      "category": "industry",
+      "roleType": "mle",
+      "highlights": []
+    },
+    {
+      "title": "Agent Algorithm Intern",
+      "company": "Beijing Academy of Artificial Intelligence (BAAI)",
+      "companyUrl": "https://www.baai.ac.cn/",
+      "location": "System Intelligence Group",
+      "start": "2026-07-01",
+      "end": "2026-10-01",
+      "category": "industry",
+      "roleType": "mle",
+      "highlights": []
+    },
+    {
+      "title": "LLM Algorithm Intern",
+      "company": "TeleAI",
+      "companyUrl": "https://www.teleai.com.cn/",
+      "location": "Xingchen General AI Lab",
+      "start": "2026-04-01",
+      "end": "2026-07-01",
+      "category": "industry",
+      "roleType": "mle",
+      "highlights": []
+    },
+    {
+      "title": "AI Algorithm Intern",
+      "company": "ChangXin Memory Technologies",
+      "companyUrl": "https://www.cxmt.com/",
+      "location": "AI Department",
+      "start": "2025-11-01",
+      "end": "2026-03-01",
+      "category": "industry",
+      "roleType": "mle",
+      "highlights": []
+    },
+    {
+      "title": "Research on Continual Learning",
+      "company": "Anhui University",
+      "companyUrl": "https://www.ahu.edu.cn/",
+      "location": "School of Artificial Intelligence",
+      "start": "2025-09-01",
+      "end": "2025-12-01",
+      "category": "research",
+      "roleType": "research",
+      "highlights": []
+    }
+  ]
+}

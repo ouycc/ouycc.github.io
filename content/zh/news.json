@@ -1,0 +1,91 @@
+[
+  {
+    "type": "work",
+    "badge": "实习",
+    "icon": "FaBriefcase",
+    "iconColor": "cyan.500",
+    "title": "加入字节跳动 · AI 数据与安全",
+    "description": "在 Seed Model-Foundation Model 业务线担任数据技术实习生，聚焦大模型数据与后训练。",
+    "date": "2026.10",
+    "sortDate": "2026-10-12",
+    "links": [
+      { "text": "字节跳动官网", "url": "https://www.bytedance.com/", "icon": "FaGlobe" }
+    ]
+  },
+  {
+    "type": "release",
+    "badge": "开源",
+    "icon": "FaRocket",
+    "iconColor": "green.500",
+    "title": "开源 EvoTrace：Text-to-SQL Agent 后训练",
+    "description": "基于 Agent Lightning、VERL、vLLM 与 FSDP 的全参数 SFT + GRPO 流水线，BIRD 独立留出集执行准确率由 14.86% 提升至 26.86%。",
+    "date": "2026.09",
+    "sortDate": "2026-09-01",
+    "links": [
+      { "text": "github.com/ouycc/EvoTrace", "url": "https://github.com/ouycc/EvoTrace", "icon": "FaGithub" }
+    ]
+  },
+  {
+    "type": "work",
+    "badge": "实习",
+    "icon": "FaBriefcase",
+    "iconColor": "purple.500",
+    "title": "加入北京智源人工智能研究院 · 系统智能研究组",
+    "description": "在系统智能研究组担任 Agent 算法实习生（2026.07 – 2026.10）。",
+    "date": "2026.07",
+    "sortDate": "2026-07-15",
+    "links": [
+      { "text": "智源研究院", "url": "https://www.baai.ac.cn/", "icon": "FaGlobe" }
+    ]
+  },
+  {
+    "type": "publication",
+    "badge": "CVPR 2026",
+    "icon": "FaFileAlt",
+    "iconColor": "blue.500",
+    "title": "一作论文 Spectral Mixture-of-Experts for Continual Learning 被 CVPR 2026 录用",
+    "description": "提出面向跨域持续学习的 Spectral MoE 框架，以频谱专家、双路由机制与动态一致性投影缓解结构干扰与组合性遗忘。",
+    "date": "2026",
+    "sortDate": "2026-06-01",
+    "links": [
+      { "text": "github.com/ouycc/Spectral_MoE", "url": "https://github.com/ouycc/Spectral_MoE", "icon": "FaGithub" }
+    ]
+  },
+  {
+    "type": "work",
+    "badge": "实习",
+    "icon": "FaBriefcase",
+    "iconColor": "cyan.500",
+    "title": "加入中国电信人工智能研究院（TeleAI）· 星辰通用 AI 实验室",
+    "description": "在星辰通用 AI 实验室担任 LLM 算法实习生（2026.04 – 2026.07）。",
+    "date": "2026.04",
+    "sortDate": "2026-04-01",
+    "links": [
+      { "text": "TeleAI 官网", "url": "https://www.teleai.com.cn/", "icon": "FaGlobe" }
+    ]
+  },
+  {
+    "type": "work",
+    "badge": "实习",
+    "icon": "FaBriefcase",
+    "iconColor": "cyan.500",
+    "title": "加入长鑫存储 · AI 部门",
+    "description": "在 AI 部门担任 AI 算法实习生（2025.11 – 2026.03）。",
+    "date": "2025.11",
+    "sortDate": "2025-11-03",
+    "links": [
+      { "text": "长鑫存储官网", "url": "https://www.cxmt.com/", "icon": "FaGlobe" }
+    ]
+  },
+  {
+    "type": "publication",
+    "badge": "PRCV · CCBR",
+    "icon": "FaFileAlt",
+    "iconColor": "blue.500",
+    "title": "两篇一作论文被 PRCV 2025 与 CCBR 2025（Oral）录用",
+    "description": "CSP-SAM：面向超声解剖结构分割的 CNN 增强与自提示 SAM 框架（PRCV 2025）；MSPD-SAM：基于多尺度适配器与并行解码的无提示心脏分割框架（CCBR 2025，Oral）。",
+    "date": "2025",
+    "sortDate": "2025-10-15",
+    "links": []
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "currentResearch": [
+    {
+      "lab": "字节跳动",
+      "emoji": "🎯",
+      "focus": "AI 数据与安全 · Seed Model-Foundation Model",
+      "link": "https://www.bytedance.com/"
+    },
+    {
+      "lab": "北京智源人工智能研究院",
+      "emoji": "🤖",
+      "focus": "系统智能研究组",
+      "link": "https://www.baai.ac.cn/"
+    },
+    {
+      "lab": "中国电信人工智能研究院",
+      "emoji": "📡",
+      "focus": "TeleAI · 星辰通用 AI 实验室",
+      "link": "https://www.teleai.com.cn/"
+    },
+    {
+      "lab": "长鑫存储",
+      "emoji": "💾",
+      "focus": "AI 部门",
+      "link": "https://www.cxmt.com/"
+    }
+  ]
+}

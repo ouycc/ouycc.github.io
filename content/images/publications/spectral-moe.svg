@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="'SF Mono', Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#88c0d0"/>
+    </marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2e3440"/>
+      <stop offset="1" stop-color="#3b4252"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" rx="22" fill="url(#bg)"/>
+  <g stroke="#4c566a" stroke-width="1" opacity="0.22">
+    <path d="M0 135H960M0 405H960"/>
+  </g>
+
+  <!-- Header -->
+  <circle cx="52" cy="45" r="6" fill="#bf616a"/>
+  <circle cx="72" cy="45" r="6" fill="#ebcb8b"/>
+  <circle cx="92" cy="45" r="6" fill="#a3be8c"/>
+  <text x="48" y="92" font-size="31" font-weight="700" fill="#eceff4">Spectral Mixture-of-Experts</text>
+  <text x="48" y="122" font-size="16.5" fill="#81a1c1">for Continual Learning  ·  DFT experts + O2Router + Dynamic Consistency Projection</text>
+  <rect x="808" y="68" width="106" height="32" rx="16" fill="#88c0d0" fill-opacity="0.14" stroke="#88c0d0" stroke-opacity="0.55"/>
+  <text x="861" y="89" text-anchor="middle" font-size="14" font-weight="700" fill="#88c0d0">CVPR 2026</text>
+
+  <!-- Input -->
+  <rect x="48" y="216" width="108" height="88" rx="12" fill="#3b4252" stroke="#4c566a" stroke-width="1.5"/>
+  <text x="102" y="253" text-anchor="middle" font-size="17" font-weight="700" fill="#eceff4">Input</text>
+  <text x="102" y="276" text-anchor="middle" font-size="12.5" fill="#81a1c1">features x</text>
+
+  <!-- DFT -->
+  <rect x="196" y="216" width="96" height="88" rx="12" fill="#3b4252" stroke="#4c566a" stroke-width="1.5"/>
+  <text x="244" y="253" text-anchor="middle" font-size="17" font-weight="700" fill="#eceff4">DFT</text>
+  <text x="244" y="276" text-anchor="middle" font-size="12.5" fill="#81a1c1">spectrum</text>
+
+  <!-- Experts -->
+  <rect x="342" y="156" width="258" height="58" rx="11" fill="#3b4252" stroke="#4c566a" stroke-width="1.5"/>
+  <rect x="352" y="168" width="8" height="34" rx="4" fill="#88c0d0"/>
+  <text x="374" y="181" font-size="15.5" font-weight="700" fill="#eceff4">Expert 1 · orthogonal</text>
+  <text x="374" y="200" font-size="12.5" fill="#81a1c1">DFT + exclusive spectral mask</text>
+
+  <rect x="342" y="231" width="258" height="58" rx="11" fill="#3b4252" stroke="#4c566a" stroke-width="1.5"/>
+  <rect x="352" y="243" width="8" height="34" rx="4" fill="#a3be8c"/>
+  <text x="374" y="256" font-size="15.5" font-weight="700" fill="#eceff4">Expert 2 · orthogonal</text>
+  <text x="374" y="275" font-size="12.5" fill="#81a1c1">disjoint frequency support</text>
+
+  <rect x="342" y="306" width="258" height="58" rx="11" fill="#3b4252" stroke="#4c566a" stroke-width="1.5"/>
+  <rect x="352" y="318" width="8" height="34" rx="4" fill="#ebcb8b"/>
+  <text x="374" y="331" font-size="15.5" font-weight="700" fill="#eceff4">Expert 3 · conjugate</text>
+  <text x="374" y="350" font-size="12.5" fill="#81a1c1">conjugate-symmetry filter</text>
+
+  <!-- Router -->
+  <rect x="650" y="216" width="108" height="88" rx="12" fill="#3b4252" stroke="#4c566a" stroke-width="1.5"/>
+  <text x="704" y="253" text-anchor="middle" font-size="17" font-weight="700" fill="#eceff4">O2Router</text>
+  <text x="704" y="276" text-anchor="middle" font-size="12.5" fill="#81a1c1">expert routing</text>
+
+  <!-- DCP -->
+  <rect x="806" y="216" width="108" height="88" rx="12" fill="#3b4252" stroke="#4c566a" stroke-width="1.5"/>
+  <text x="860" y="253" text-anchor="middle" font-size="17" font-weight="700" fill="#eceff4">DCP</text>
+  <text x="860" y="276" text-anchor="middle" font-size="12.5" fill="#81a1c1">consistency</text>
+
+  <!-- Arrows -->
+  <g fill="none" stroke="#88c0d0" stroke-width="1.8" marker-end="url(#arrow)">
+    <path d="M156 260H192"/>
+    <path d="M292 260C316 260 318 185 338 185"/>
+    <path d="M292 260H338"/>
+    <path d="M292 260C316 260 318 335 338 335"/>
+    <path d="M600 185C624 185 626 260 646 260"/>
+    <path d="M600 260H646"/>
+    <path d="M600 335C624 335 626 260 646 260"/>
+    <path d="M758 260H802"/>
+  </g>
+
+  <!-- Metrics strip -->
+  <rect x="48" y="416" width="864" height="80" rx="14" fill="#3b4252" fill-opacity="0.72" stroke="#4c566a" stroke-width="1.2"/>
+  <text x="112" y="451" text-anchor="middle" font-size="23" font-weight="700" fill="#88c0d0">78.1%</text>
+  <text x="112" y="475" text-anchor="middle" font-size="12" fill="#81a1c1">Average accuracy</text>
+  <text x="336" y="451" text-anchor="middle" font-size="23" font-weight="700" fill="#a3be8c">86.3%</text>
+  <text x="336" y="475" text-anchor="middle" font-size="12" fill="#81a1c1">Last accuracy</text>
+  <text x="560" y="451" text-anchor="middle" font-size="23" font-weight="700" fill="#ebcb8b">23.5M</text>
+  <text x="560" y="475" text-anchor="middle" font-size="12" fill="#81a1c1">trainable parameters</text>
+  <text x="792" y="451" text-anchor="middle" font-size="23" font-weight="700" fill="#b48ead">0.91 / 0.61</text>
+  <text x="792" y="475" text-anchor="middle" font-size="12" fill="#81a1c1">forgetting AUC (from 1.81 / 1.68)</text>
+  <g stroke="#4c566a" stroke-width="1" opacity="0.7">
+    <path d="M224 436V476M448 436V476M672 436V476"/>
+  </g>
+</svg>
