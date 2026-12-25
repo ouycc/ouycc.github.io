@@ -15,11 +15,11 @@ const iconFor = (a: Award): string => {
   if (a.kind === 'innovation') return 'FaLightbulb'
   if (a.kind === 'competition') {
     const t = (a.title + ' ' + (a.org || '')).toLowerCase()
-    if (t.includes('first')) return 'FaTrophy'
-    if (t.includes('second')) return 'FaMedal'
-    if (t.includes('third')) return 'FaAward'
-    if (t.includes('meritorious')) return 'FaStar'
-    if (t.includes('honorable')) return 'FaAward'
+    if (/first|一等奖|冠军|第\s*1\s*名/.test(t)) return 'FaTrophy'
+    if (/second|二等奖|亚军|第\s*2\s*名/.test(t)) return 'FaMedal'
+    if (/third|3rd|三等奖|季军|第\s*3\s*名/.test(t)) return 'FaAward'
+    if (/meritorious/.test(t)) return 'FaStar'
+    if (/honorable/.test(t)) return 'FaAward'
     return 'FaChartBar'
   }
   return 'FaCoins'

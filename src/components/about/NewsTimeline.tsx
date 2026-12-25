@@ -228,6 +228,11 @@ const NewsTimeline: React.FC<NewsTimelineProps> = ({ news, showHeader: _showHead
       fg: tc.param,
       icon: 'FaBriefcase'
     },
+    award: {
+      bg: isDark ? 'rgba(235, 203, 139, 0.15)' : 'rgba(196, 125, 70, 0.12)',
+      fg: tc.highlight,
+      icon: 'FaTrophy'
+    },
     default: {
       bg: isDark ? 'rgba(163, 190, 140, 0.15)' : 'rgba(54, 128, 90, 0.1)',
       fg: tc.prompt,

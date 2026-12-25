@@ -39,6 +39,19 @@
     ]
   },
   {
+    "type": "award",
+    "badge": "FIE2026",
+    "icon": "FaTrophy",
+    "iconColor": "orange.400",
+    "title": "FIE2026 中文叙实性推理评测：微调赛道第 3 名、提示词赛道第 13 名",
+    "description": "在第二十五届中国计算语言学大会（CCL 2026）技术评测任务一——第二届中文叙实性推理评测（FIE2026）中，所在“全对队”获微调赛道第 3 名、提示词赛道第 13 名。方案结合六阶段结构化思维链、叙实性谓词语义资源库，以及 Qwen3.5-9B 的 LoRA 微调与 SimPO 偏好优化；本人为技术报告共同第一作者。",
+    "date": "2026.07",
+    "sortDate": "2026-07-06",
+    "links": [
+      { "text": "github.com/UM-FAH-Yuan/FIE2026", "url": "https://github.com/UM-FAH-Yuan/FIE2026", "icon": "FaGithub" }
+    ]
+  },
+  {
     "type": "publication",
     "badge": "CVPR 2026",
     "icon": "FaFileAlt",

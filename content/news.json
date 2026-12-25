@@ -39,6 +39,19 @@
     ]
   },
   {
+    "type": "award",
+    "badge": "FIE2026",
+    "icon": "FaTrophy",
+    "iconColor": "orange.400",
+    "title": "FIE2026: 3rd place in the fine-tuning track, 13th in the prompt track with Team 全对队",
+    "description": "At the 2nd Chinese Factivity Inference Evaluation (a CCL 2026 shared task), our team 全对队 ranked 3rd in the Fine-Tuning Track and 13th in the Prompt Track, combining structured chain-of-thought with LoRA SFT and SimPO on Qwen3.5-9B. Co-first author of the technical report.",
+    "date": "Jul 2026",
+    "sortDate": "2026-07-06",
+    "links": [
+      { "text": "github.com/UM-FAH-Yuan/FIE2026", "url": "https://github.com/UM-FAH-Yuan/FIE2026", "icon": "FaGithub" }
+    ]
+  },
+  {
     "type": "publication",
     "badge": "CVPR 2026",
     "icon": "FaFileAlt",
