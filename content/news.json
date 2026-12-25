@@ -57,9 +57,9 @@
     "icon": "FaFileAlt",
     "iconColor": "blue.500",
     "title": "First-author paper accepted to CVPR 2026",
-    "description": "Spectral Mixture-of-Experts for Continual Learning — a parameter-efficient continual-learning framework with spectral experts, a dual online–offline router, and dynamic consistency projection.",
-    "date": "2026",
-    "sortDate": "2026-06-01",
+    "description": "Accepted to CVPR 2026 in February 2026. Spectral Mixture-of-Experts for Continual Learning is a parameter-efficient continual-learning framework with spectral experts, a dual online–offline router, and dynamic consistency projection.",
+    "date": "Feb 2026",
+    "sortDate": "2026-02-01",
     "links": [
       { "text": "github.com/ouycc/Spectral_MoE", "url": "https://github.com/ouycc/Spectral_MoE", "icon": "FaGithub" }
     ]
