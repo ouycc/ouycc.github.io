@@ -46,6 +46,8 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
   const borderColor = useColorModeValue('gray.200', 'gray.700')
   const cardBg = useColorModeValue('white', 'gray.800')
   const accentText = useColorModeValue('cyan.700', 'cyan.300')
+  const accentColor = useColorModeValue('cyan.700', 'cyan.400')
+  const promptColor = useColorModeValue('yellow.700', 'yellow.400')
   const heroIntro = siteConfig.heroIntro
   const avatarSrc = i18n.language?.toLowerCase().startsWith('zh') ? avatar : 'avatar-en.svg'
 
@@ -86,7 +88,7 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
             >
               <MotionText
                 as="span"
-                color="yellow.400"
+                color={promptColor}
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.3 }}
@@ -109,7 +111,7 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.2, delay: 0.6 }}
-                color="cyan.400"
+                color={accentColor}
                 fontFamily="mono"
                 display="flex"
                 alignItems="center"
@@ -135,7 +137,7 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
               flexWrap="nowrap"
               w="full"
             >
-              <Text color="yellow.400" fontSize={["xs", "sm"]}>$</Text>
+              <Text color={promptColor} fontSize={["xs", "sm"]}>$</Text>
               <Text fontSize={["xs", "sm"]} color={useColorModeValue('gray.600', 'gray.400')}>{t('hero.sometimesI')}</Text>
               <Box h={["18px", "20px", "24px"]} overflow="hidden">
                 <MotionBox
@@ -151,7 +153,7 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
                     <Text
                       key={index}
                       h={["18px", "20px", "24px"]}
-                      color="cyan.400"
+                      color={accentColor}
                       fontWeight="bold"
                       fontSize={["xs", "sm"]}
                       fontFamily="mono"
@@ -291,7 +293,7 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
               </Text>
               <HStack spacing={2} flexShrink={0}>
                 <Link href={`mailto:${siteOwner.contact.academicEmail}`} isExternal _hover={{ textDecoration: 'none' }}>
-                  <HStack spacing={1.5} color={textColor} transition="all 0.15s" _hover={{ color: 'cyan.400' }}>
+                  <HStack spacing={1.5} color={textColor} transition="all 0.15s" _hover={{ color: accentColor }}>
                     <DynamicIcon name="FaEnvelope" boxSize={3.5} />
                     <Text fontSize="xs" fontFamily="mono">email</Text>
                   </HStack>
@@ -300,7 +302,7 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
                   <>
                     <Text color={textColor} opacity={0.2}>/</Text>
                     <Link href={siteOwner.social.linkedin} isExternal _hover={{ textDecoration: 'none' }}>
-                      <HStack spacing={1.5} color={textColor} transition="all 0.15s" _hover={{ color: 'cyan.400' }}>
+                      <HStack spacing={1.5} color={textColor} transition="all 0.15s" _hover={{ color: accentColor }}>
                         <DynamicIcon name="FaLinkedin" boxSize={3.5} />
                         <Text fontSize="xs" fontFamily="mono">linkedin</Text>
                       </HStack>
@@ -327,7 +329,7 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
               <HStack spacing={[1, 1.5]} justify="center">
                 {heroSocialIcons.map((item) => (
                   <Tooltip key={item.label} label={item.label} fontSize="xs" hasArrow placement="bottom" openDelay={200} fontFamily="mono">
-                    <Link href={item.href} isExternal _hover={{ textDecoration: 'none' }}>
+                    <Link href={item.href} isExternal aria-label={item.label} _hover={{ textDecoration: 'none' }}>
                       <Box
                         p={1.5}
                         cursor="pointer"

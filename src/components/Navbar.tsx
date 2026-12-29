@@ -71,8 +71,8 @@ const Navbar: React.FC = () => {
           transition="opacity 0.15s"
         >
           <Image
-            src={`${import.meta.env.BASE_URL}logo-icon.svg`}
-            alt="TermHub"
+            src={`${import.meta.env.BASE_URL}favicon.svg`}
+            alt={siteOwner.name.display}
             h="28px"
             w="28px"
           />

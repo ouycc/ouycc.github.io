@@ -4,8 +4,20 @@
       <stop offset="0" stop-color="#2e3440"/>
       <stop offset="1" stop-color="#3b4252"/>
     </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#88c0d0"/>
+      <stop offset="0.55" stop-color="#a3be8c"/>
+      <stop offset="1" stop-color="#cba6c9"/>
+    </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
-  <text x="9" y="44" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="34" font-weight="700" fill="#eceff4" letter-spacing="-1">YC</text>
-  <rect x="51" y="20" width="5" height="28" fill="#88c0d0"/>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13.5" fill="none" stroke="url(#ring)" stroke-width="2.4"/>
+  <g transform="translate(32 32) scale(1.28) translate(-16 -16.5)" fill="#ebcb8b" fill-opacity="0.14" stroke="#ebcb8b" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3 15 L4.5 3 L12 8.5 Z"/>
+    <path d="M29 15 L27.5 3 L20 8.5 Z"/>
+    <path d="M4 17 C4 9.5 9.5 6 16 6 C22.5 6 28 9.5 28 17 C28 25.5 22.5 30 16 30 C9.5 30 4 25.5 4 17 Z"/>
+    <circle cx="11" cy="17.5" r="1.9" fill="#ebcb8b" stroke="none"/>
+    <circle cx="21" cy="17.5" r="1.9" fill="#ebcb8b" stroke="none"/>
+    <path d="M14.5 21.5 L16 23 L17.5 21.5" fill="none" stroke-width="2.1"/>
+  </g>
 </svg>
