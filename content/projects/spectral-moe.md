@@ -8,7 +8,7 @@ isOpenSource: true
 badge: "🏆 CVPR 2026"
 featured: true
 role: lead
-featuredImage: /images/publications/spectral-moe.svg
+featuredImage: /images/publications/spectral-moe.jpg
 ---
 
 Spectral MoE is a parameter-efficient continual-learning framework for CLIP-based cross-domain learning. It confines each expert's updates to a disjoint frequency subspace through spectral masks, and keeps routing consistent across tasks with an offline importance memory and a dynamic consistency projection.

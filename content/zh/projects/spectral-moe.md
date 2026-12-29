@@ -8,7 +8,7 @@ isOpenSource: true
 badge: "🏆 CVPR 2026"
 featured: true
 role: lead
-featuredImage: /images/publications/spectral-moe.svg
+featuredImage: /images/publications/spectral-moe.jpg
 ---
 
 Spectral MoE 是一个面向 CLIP 跨域持续学习的参数高效微调框架：通过频谱掩码将各专家的更新限制在互不相交的频率子空间中，并借助离线重要性记忆与动态一致性投影保持跨任务路由的稳定。
