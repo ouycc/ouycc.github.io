@@ -16,9 +16,10 @@ const Navbar: React.FC = () => {
   const location = useLocation()
   const { isOpen, onOpen, onClose } = useDisclosure()
   const { t, i18n } = useTranslation()
+  const isZh = i18n.language?.toLowerCase().startsWith('zh')
 
   const toggleLanguage = () => {
-    i18n.changeLanguage(i18n.language === 'zh' ? 'en' : 'zh')
+    i18n.changeLanguage(isZh ? 'en' : 'zh')
   }
 
   const socialLinks = [
@@ -147,7 +148,7 @@ const Navbar: React.FC = () => {
             }}
             transition="all 0.2s"
           >
-            {i18n.language === 'zh' ? 'EN' : '中'}
+            {isZh ? 'EN' : '中'}
           </Button>
           <IconButton
             aria-label={t('aria.toggleColorMode')}
@@ -214,7 +215,7 @@ const Navbar: React.FC = () => {
                   onClick={toggleLanguage}
                   flex={1}
                 >
-                  {i18n.language === 'zh' ? 'English' : '中文'}
+                  {isZh ? 'English' : '中文'}
                 </Button>
                 <IconButton
                   aria-label={t('aria.toggleColorMode')}

@@ -48,7 +48,7 @@ const fmtDateFn = (v: string | undefined, presentLabel: string, lang: string) =>
   if (v.toLowerCase() === 'present') return presentLabel
   const d = new Date(v)
   if (Number.isNaN(d.getTime())) return v
-  return d.toLocaleDateString(lang === 'zh' ? 'zh-CN' : 'en-US', { month: 'short', year: 'numeric' })
+  return d.toLocaleDateString(lang?.toLowerCase().startsWith('zh') ? 'zh-CN' : 'en-US', { month: 'short', year: 'numeric' })
 }
 
 /* ── Component ─────────────────────────────────────────────────── */
