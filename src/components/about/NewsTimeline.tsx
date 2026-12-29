@@ -13,6 +13,8 @@ interface NewsTimelineProps {
   showHeader?: boolean
 }
 
+const INITIAL_NEWS_COUNT = 6
+
 const blink = keyframes`
   0%, 100% { opacity: 1; }
   50% { opacity: 0; }
@@ -113,6 +115,11 @@ const NewsTimeline: React.FC<NewsTimelineProps> = ({ news, showHeader: _showHead
   const [currentTime, setCurrentTime] = useState(new Date());
   const [expandedItems, setExpandedItems] = useState<Record<number, boolean>>({});
   const [hoveredItem, setHoveredItem] = useState<number | null>(null);
+  const [showAllNews, setShowAllNews] = useState(false);
+  const visibleNews = useMemo(
+    () => (showAllNews ? news : news.slice(0, INITIAL_NEWS_COUNT)),
+    [news, showAllNews],
+  );
   
   // Responsive check
   const isMobile = useBreakpointValue({ base: true, sm: false });
@@ -554,7 +561,7 @@ const NewsTimeline: React.FC<NewsTimelineProps> = ({ news, showHeader: _showHead
           </Flex>
 
           {/* Table rows */}
-          {news.map((item, index) => (
+          {visibleNews.map((item, index) => (
             <Box
               key={index}
               borderBottom={`1px dotted ${termBorder}`}
@@ -573,7 +580,7 @@ const NewsTimeline: React.FC<NewsTimelineProps> = ({ news, showHeader: _showHead
                 bg={expandedItems[index] ? (isDark ? 'rgba(76,86,106,0.2)' : 'rgba(203,213,225,0.3)') : 'transparent'}
               >
                 <Text w={dateColumnWidth} color={termHighlight} fontWeight="medium" isTruncated>
-                  {formatDate(item.date)}
+                  {formatDate(item.sortDate || item.date)}
                 </Text>
                 <Box w={typeColumnWidth}>
                   <Flex
@@ -751,6 +758,33 @@ const NewsTimeline: React.FC<NewsTimelineProps> = ({ news, showHeader: _showHead
               </Collapse>
             </Box>
           ))}
+
+          {news.length > INITIAL_NEWS_COUNT && (
+            <Flex justify="center" pt={[1.5, 2]} pb={[0.5, 1]}>
+              <Box
+                as="button"
+                type="button"
+                onClick={() => setShowAllNews((prev) => !prev)}
+                px={2.5}
+                py={0.5}
+                borderRadius="sm"
+                border="1px dashed"
+                borderColor={termBorder}
+                color={termCommand}
+                fontFamily="mono"
+                fontSize={["3xs", "2xs"]}
+                transition="all 0.15s"
+                _hover={{
+                  borderColor: termCommand,
+                  bg: isDark ? 'rgba(136,192,208,0.08)' : 'rgba(42,118,156,0.06)',
+                }}
+              >
+                {showAllNews
+                  ? t('newsTimeline.showLess')
+                  : t('newsTimeline.showAll', { count: news.length })}
+              </Box>
+            </Flex>
+          )}
         </Box>
       </Box>
 
@@ -775,7 +809,7 @@ const NewsTimeline: React.FC<NewsTimelineProps> = ({ news, showHeader: _showHead
                 <Box as="span" color={termSuccess} fontWeight="bold">cat</Box>{' '}
                 <Box as="span" color={termParam}>./brain/memories/</Box>
                 <Box as="span" color={termHighlight}>
-                  {truncateText(news[hoveredItem]?.title, isVerySmallScreen ? 12 : 25).replace(/\s+/g, '_').toLowerCase()}
+                  {truncateText(visibleNews[hoveredItem]?.title, isVerySmallScreen ? 12 : 25).replace(/\s+/g, '_').toLowerCase()}
                 </Box>
               </>)
             : (<>

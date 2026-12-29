@@ -6,7 +6,8 @@
     "projects": "项目展示",
     "articles": "博客文章",
     "guide": "使用指南",
-    "navigation": "导航"
+    "navigation": "导航",
+    "cv": "简历"
   },
   "aria": {
     "openNav": "打开导航菜单",
@@ -23,6 +24,8 @@
     "contact": "联系方式",
     "selectedPublications": "精选论文",
     "viewAllPublications": "查看全部论文",
+    "selectedProjects": "精选项目",
+    "viewAllProjects": "查看全部项目",
     "myJourney": "我的旅程",
     "viewAllExperience": "查看全部经历",
     "equalContribution": "* 同等贡献",
@@ -36,6 +39,11 @@
     "awardsAndHonors": "获奖与荣誉",
     "awardsSpanning": "个奖项，涵盖",
     "categories": "个类别"
+  },
+  "skills": {
+    "core": "语言与框架",
+    "train": "训练与后训练",
+    "agent": "Agent、数据与评测"
   },
   "hero": {
     "greeting": "你好，我是",
@@ -96,6 +104,8 @@
     "contactInfo": "联系信息",
     "quickLinks": "快速链接",
     "email": "邮箱：",
+    "resume": "简历：",
+    "location": "地点：",
     "linkedin": "领英：",
     "github": "GitHub：",
     "medium": "Medium：",
@@ -120,6 +130,8 @@
     "more": "[+more]",
     "devNull": "/dev/null",
     "clickToExpand": "# click rows to expand",
+    "showAll": "[+] 展开全部 {{count}} 条动态",
+    "showLess": "[-] 收起",
     "easterEgg1": "// TODO: refactor brain.js",
     "easterEgg2": "// keep exploring...",
     "easterEgg3": "// you seem curious :)"

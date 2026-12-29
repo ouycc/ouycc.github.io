@@ -39,6 +39,7 @@ export interface SkillsSlotProps {}
 export interface JourneySlotProps {}
 export interface MentorshipSlotProps {}
 export interface SelectedPublicationsSlotProps {}
+export interface SelectedProjectsSlotProps {}
 export interface TalksSlotProps {}
 export interface TeachingSlotProps {}
 export interface ContactSlotProps {}
@@ -56,6 +57,7 @@ export interface ComponentSlots {
   journey: React.ComponentType<JourneySlotProps>
   mentorship: React.ComponentType<MentorshipSlotProps>
   selectedPublications: React.ComponentType<SelectedPublicationsSlotProps>
+  selectedProjects: React.ComponentType<SelectedProjectsSlotProps>
   talks: React.ComponentType<TalksSlotProps>
   teaching: React.ComponentType<TeachingSlotProps>
   contact: React.ComponentType<ContactSlotProps>
@@ -72,6 +74,7 @@ export const DEFAULT_SECTIONS: SlotName[] = [
   'bio',
   'newsDisplay',
   'selectedPublications',
+  'selectedProjects',
   'journey',
   'skills',
   'mentorship',
@@ -84,7 +87,7 @@ export const DEFAULT_SECTIONS: SlotName[] = [
 
 /** Sections that are rendered as home page sections (not layout-level) */
 export const SECTION_SLOTS: SlotName[] = [
-  'hero', 'bio', 'skills', 'newsDisplay', 'selectedPublications',
+  'hero', 'bio', 'skills', 'newsDisplay', 'selectedPublications', 'selectedProjects',
   'journey', 'mentorship', 'talks', 'teaching', 'accomplishments',
   'contact', 'footer',
 ]

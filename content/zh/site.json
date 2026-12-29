@@ -1,63 +1,145 @@
 {
   "_comment": "尹晨的中文作品集配置",
-
   "template": "terminal",
   "components": {},
   "sections": [
-    "hero", "bio", "newsDisplay", "selectedPublications",
-    "journey", "skills", "accomplishments", "contact", "footer"
+    "hero",
+    "bio",
+    "newsDisplay",
+    "selectedPublications",
+    "selectedProjects",
+    "journey",
+    "skills",
+    "accomplishments",
+    "contact",
+    "footer"
   ],
-
   "name": {
     "full": "尹晨",
     "first": "晨",
     "nickname": "尹晨",
     "last": "尹",
     "display": "尹晨",
-    "authorVariants": ["尹晨", "Chen Yin", "Yin Chen", "Chen Yin et al."]
+    "authorVariants": [
+      "尹晨",
+      "Chen Yin",
+      "Yin Chen",
+      "Chen Yin et al."
+    ]
   },
-
-  "title": "尹晨 — 大模型算法工程师",
-  "tagline": "大模型算法工程师，专注 Agent、后训练与评测——把轨迹变成训练信号，把 BadCase 变成下一轮迭代。",
+  "title": "尹晨 · 2027 届硕士 · 大模型算法方向",
+  "tagline": "安徽大学硕士（2027 届），专注大模型 Agent、后训练与评测——把轨迹变成训练信号，把 BadCase 变成下一轮迭代。",
   "avatar": "avatar.svg",
-
+  "heroIntro": {
+    "status": "安徽大学 · 计算机科学与技术硕士 · 2027 届",
+    "focus": "求职方向：大模型 Agent · 后训练 · 评测",
+    "metrics": [
+      {
+        "value": "CVPR 2026",
+        "label": "一作论文"
+      },
+      {
+        "value": "3 篇",
+        "label": "CVPR / PRCV / CCBR 一作"
+      },
+      {
+        "value": "第 3 名",
+        "label": "FIE2026 微调"
+      },
+      {
+        "value": "4 段",
+        "label": "工业界研究实习"
+      }
+    ]
+  },
   "terminal": {
     "username": "ouycc",
     "rotatingSubtitles": [
-      "研究大模型 Agent 后训练",
-      "开展 GRPO 强化学习训练",
-      "设计沙盒化评测集与验证环境",
-      "治理与合成 Agent 轨迹数据",
-      "对 BadCase 做根因归因",
-      "研究频谱专家混合与持续学习"
+      "后训练工具调用 Agent",
+      "开展 GRPO 强化学习",
+      "设计沙盒化评测集",
+      "治理与合成 Agent 轨迹",
+      "做 BadCase 根因归因",
+      "研究频谱专家混合"
     ],
     "skills": [
-      { "name": "Python", "icon": "FaCode" },
-      { "name": "PyTorch", "icon": "FaBrain" },
-      { "name": "HuggingFace", "icon": "FaHeart" },
-      { "name": "LoRA / 全参 SFT", "icon": "FaCodeBranch" },
-      { "name": "GRPO", "icon": "FaChartBar" },
-      { "name": "Megatron-LM", "icon": "FaProjectDiagram" },
-      { "name": "VERL · vLLM", "icon": "FaRocket" },
-      { "name": "FSDP · Ray", "icon": "FaBolt" },
-      { "name": "Agent / Tool Calling", "icon": "FaRobot" },
-      { "name": "MCP · FastMCP", "icon": "FaTerminal" },
-      { "name": "RAG · 混合检索", "icon": "FaDatabase" },
-      { "name": "LLM-as-Judge", "icon": "FaStar" },
-      { "name": "Docker 沙盒", "icon": "FaFolder" }
+      {
+        "name": "Python",
+        "icon": "FaCode",
+        "group": "core"
+      },
+      {
+        "name": "PyTorch",
+        "icon": "FaBrain",
+        "group": "core"
+      },
+      {
+        "name": "HuggingFace",
+        "icon": "FaHeart",
+        "group": "core"
+      },
+      {
+        "name": "LoRA / 全参 SFT",
+        "icon": "FaCodeBranch",
+        "group": "train"
+      },
+      {
+        "name": "GRPO",
+        "icon": "FaChartBar",
+        "group": "train"
+      },
+      {
+        "name": "Megatron-LM",
+        "icon": "FaProjectDiagram",
+        "group": "train"
+      },
+      {
+        "name": "VERL · vLLM",
+        "icon": "FaRocket",
+        "group": "train"
+      },
+      {
+        "name": "FSDP · Ray",
+        "icon": "FaBolt",
+        "group": "train"
+      },
+      {
+        "name": "Agent / Tool Calling",
+        "icon": "FaRobot",
+        "group": "agent"
+      },
+      {
+        "name": "MCP · FastMCP",
+        "icon": "FaTerminal",
+        "group": "agent"
+      },
+      {
+        "name": "RAG · 混合检索",
+        "icon": "FaDatabase",
+        "group": "agent"
+      },
+      {
+        "name": "LLM-as-Judge",
+        "icon": "FaStar",
+        "group": "agent"
+      },
+      {
+        "name": "Docker 沙盒",
+        "icon": "FaFolder",
+        "group": "agent"
+      }
     ],
     "timezone": "Asia/Shanghai"
   },
-
   "contact": {
     "email": "yinchen@stu.ahu.edu.cn",
     "academicEmail": "yinchen@stu.ahu.edu.cn",
     "hiringEmail": "yinchen@stu.ahu.edu.cn",
     "location": "中国 · 合肥"
   },
-
   "social": {
     "github": "https://github.com/ouycc",
+    "cv": "/resume.pdf",
     "linkedin": "",
     "medium": "",
     "googleScholar": "",
@@ -69,9 +151,7 @@
     "blog": "",
     "email": "mailto:yinchen@stu.ahu.edu.cn"
   },
-
   "pets": [],
-
   "features": {
     "publications": true,
     "projects": true,
@@ -81,11 +161,29 @@
     "pets": false,
     "guide": false
   },
-
   "heroSocialIcons": [
-    { "platform": "github", "icon": "FaGithub", "label": "GitHub", "color": "#88c0d0" },
-    { "platform": "email", "icon": "FaEnvelope", "label": "Email", "color": "#ebcb8b" }
+    {
+      "platform": "github",
+      "icon": "FaGithub",
+      "label": "GitHub",
+      "color": "#88c0d0"
+    },
+    {
+      "platform": "cv",
+      "icon": "FaFileAlt",
+      "label": "简历 / CV",
+      "color": "#a3be8c"
+    },
+    {
+      "platform": "email",
+      "icon": "FaEnvelope",
+      "label": "Email",
+      "color": "#ebcb8b"
+    }
   ],
-
-  "selectedPublicationIds": ["cvpr2026-spectral-moe", "prcv2025-csp-sam", "ccbr2025-mspd-sam"]
+  "selectedPublicationIds": [
+    "cvpr2026-spectral-moe",
+    "prcv2025-csp-sam",
+    "ccbr2025-mspd-sam"
+  ]
 }

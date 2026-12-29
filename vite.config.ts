@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import markdown from './plugins/vite-plugin-markdown'
 import contentImages from './plugins/vite-plugin-content-images'
 import { resolve } from 'path'
-import { copyFileSync, mkdirSync, writeFileSync } from 'fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'fs'
 
 // https://vitejs.dev/config/
 export default defineConfig({
@@ -18,7 +18,12 @@ export default defineConfig({
         const outDir = resolve(__dirname, 'dist')
         try {
           mkdirSync(outDir, { recursive: true })
-          copyFileSync(resolve(outDir, 'index.html'), resolve(outDir, '404.html'))
+          const indexHtml = readFileSync(resolve(outDir, 'index.html'))
+          writeFileSync(resolve(outDir, '404.html'), indexHtml)
+          for (const route of ['publications', 'experience', 'projects']) {
+            mkdirSync(resolve(outDir, route), { recursive: true })
+            writeFileSync(resolve(outDir, route, 'index.html'), indexHtml)
+          }
           writeFileSync(resolve(outDir, '.nojekyll'), '')
         } catch {
           // Build output not available (e.g. dev mode) — skip

@@ -36,8 +36,6 @@ jobs:
           # User site (repo "ouycc.github.io") is served from the domain root;
           # any other repo is served from /<repo-name>/.
           BASE_URL: ${{ endsWith(github.event.repository.name, '.github.io') && '/' || format('/{0}/', github.event.repository.name) }}
-          # .env is gitignored, so the tab title is supplied to CI here.
-          VITE_SITE_TITLE: "尹晨 | 大模型算法工程师"
 
       - name: Ensure SPA fallback and .nojekyll
         run: |

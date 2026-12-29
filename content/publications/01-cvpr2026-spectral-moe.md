@@ -9,6 +9,7 @@ month: June
 status: accepted
 keywords: [Continual Learning, Mixture-of-Experts, Parameter-Efficient Fine-Tuning, Spectral Experts, Dynamic Consistency Projection]
 links:
+  paper: "https://openaccess.thecvf.com/content/CVPR2026/papers/Yin_Spectral_Mixture-of-Experts_for_Continual_Learning_CVPR_2026_paper.pdf"
   code: "https://github.com/ouycc/Spectral_MoE"
 specialBadges: ["First Author"]
 isFirstAuthor: true

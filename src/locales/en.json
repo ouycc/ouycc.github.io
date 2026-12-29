@@ -6,7 +6,8 @@
     "projects": "Projects",
     "articles": "Articles",
     "guide": "Guide",
-    "navigation": "Navigation"
+    "navigation": "Navigation",
+    "cv": "CV"
   },
   "aria": {
     "openNav": "Open navigation menu",
@@ -23,6 +24,8 @@
     "contact": "Contact",
     "selectedPublications": "Selected Publications",
     "viewAllPublications": "View all publications",
+    "selectedProjects": "Selected Projects",
+    "viewAllProjects": "View all projects",
     "myJourney": "My Journey",
     "viewAllExperience": "View all experience",
     "equalContribution": "* equal contribution",
@@ -36,6 +39,11 @@
     "awardsAndHonors": "Awards & Honors",
     "awardsSpanning": "awards spanning",
     "categories": "categories"
+  },
+  "skills": {
+    "core": "Languages & Frameworks",
+    "train": "Training & Post-training",
+    "agent": "Agents, Data & Evaluation"
   },
   "hero": {
     "greeting": "Hi there, I'm",
@@ -96,6 +104,8 @@
     "contactInfo": "Contact Information",
     "quickLinks": "Quick Links",
     "email": "Email:",
+    "resume": "CV / Resume:",
+    "location": "Location:",
     "linkedin": "LinkedIn:",
     "github": "GitHub:",
     "medium": "Medium:",
@@ -120,6 +130,8 @@
     "more": "[+more]",
     "devNull": "/dev/null",
     "clickToExpand": "# click rows to expand",
+    "showAll": "[+] show all {{count}} entries",
+    "showLess": "[-] show fewer",
     "easterEgg1": "// TODO: refactor brain.js",
     "easterEgg2": "// keep exploring...",
     "easterEgg3": "// you seem curious :)"

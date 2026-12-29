@@ -1,17 +1,18 @@
 // SPDX-FileCopyrightText: 2026 Yaoyao(Freax) Qian <limyoonaxi@gmail.com>
 // SPDX-License-Identifier: GPL-3.0-only
 
+import { lazy } from 'react'
 import type { TemplateConfig } from '../types'
 import theme from '../../theme'
 
 import Layout from '../../components/Layout'
 import Home from '../../components/Home'
-import Publications from '../../components/Publications'
-import Projects from '../../components/Projects'
-import Articles from '../../components/Articles'
-import Experience from '../../components/Experience'
-import GuideLanding from '../../components/GuideLanding'
-import GuideDocs from '../../components/GuideDocs'
+const Publications = lazy(() => import('../../components/Publications'))
+const Projects = lazy(() => import('../../components/Projects'))
+const Articles = lazy(() => import('../../components/Articles'))
+const Experience = lazy(() => import('../../components/Experience'))
+const GuideLanding = lazy(() => import('../../components/GuideLanding'))
+const GuideDocs = lazy(() => import('../../components/GuideDocs'))
 
 import Navbar from '../../components/Navbar'
 import HeroSection from '../../components/about/HeroSection'
@@ -24,6 +25,7 @@ import SkillsSection from '../../components/sections/SkillsSection'
 import JourneySection from '../../components/sections/JourneySection'
 import MentorshipSection from '../../components/sections/MentorshipSection'
 import SelectedPublicationsSection from '../../components/sections/SelectedPublicationsSection'
+import SelectedProjectsSection from '../../components/sections/SelectedProjectsSection'
 import TalksSection from '../../components/sections/TalksSection'
 import TeachingSection from '../../components/sections/TeachingSection'
 import ContactSection from '../../components/sections/ContactSection'
@@ -54,6 +56,7 @@ const terminalTemplate: TemplateConfig = {
     journey: JourneySection,
     mentorship: MentorshipSection,
     selectedPublications: SelectedPublicationsSection,
+    selectedProjects: SelectedProjectsSection,
     talks: TalksSection,
     teaching: TeachingSection,
     contact: ContactSection,

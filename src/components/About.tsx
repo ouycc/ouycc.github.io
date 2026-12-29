@@ -35,6 +35,7 @@ function About() {
   const Journey = useSlot('journey')
   const Mentorship = useSlot('mentorship')
   const SelectedPublications = useSlot('selectedPublications')
+  const SelectedProjects = useSlot('selectedProjects')
   const Talks = useSlot('talks')
   const Teaching = useSlot('teaching')
   const Accomplishments = useSlot('accomplishments')
@@ -81,6 +82,8 @@ function About() {
         return <Mentorship key={key} />
       case 'selectedPublications':
         return <SelectedPublications key={key} />
+      case 'selectedProjects':
+        return <SelectedProjects key={key} />
       case 'talks':
         return <Talks key={key} />
       case 'teaching':

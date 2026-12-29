@@ -4,24 +4,32 @@
       "lab": "ByteDance",
       "emoji": "🎯",
       "focus": "AI Data & Security · Seed Model-Foundation Model",
+      "role": "Data Technology Intern",
+      "period": "2026.10 – Present",
       "link": "https://www.bytedance.com/"
     },
     {
       "lab": "Beijing Academy of Artificial Intelligence (BAAI)",
       "emoji": "🤖",
       "focus": "System Intelligence Group",
+      "role": "Agent Algorithm Intern",
+      "period": "2026.07 – 2026.10",
       "link": "https://www.baai.ac.cn/"
     },
     {
       "lab": "TeleAI",
       "emoji": "📡",
       "focus": "Xingchen General AI Lab",
+      "role": "LLM Algorithm Intern",
+      "period": "2026.04 – 2026.07",
       "link": "https://www.teleai.com.cn/"
     },
     {
       "lab": "ChangXin Memory Technologies",
       "emoji": "💾",
       "focus": "AI Department",
+      "role": "AI Algorithm Intern",
+      "period": "2025.11 – 2026.03",
       "link": "https://www.cxmt.com/"
     }
   ]

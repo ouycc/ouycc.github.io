@@ -1,5 +1,5 @@
 import { Box, VStack, Text, useColorModeValue, Image, HStack, Container, Stack, Link, Flex, SimpleGrid, Heading, Tooltip } from '@chakra-ui/react'
-import { motion } from 'framer-motion'
+import { motion, useReducedMotion } from 'framer-motion'
 import { withBase } from '@/utils/asset'
 import DynamicIcon from '../DynamicIcon'
 import { useTranslation } from 'react-i18next'
@@ -14,6 +14,8 @@ interface ResearchItem {
   emoji: string
   advisor?: string
   focus: string
+  role?: string
+  period?: string
   link: string
 }
 
@@ -34,12 +36,18 @@ interface HeroSectionProps {
 }
 
 const HeroSection = ({ title, avatar, research = [], researchLogos = {}, education = [], educationLogos = {} }: HeroSectionProps) => {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const { siteOwner, siteConfig } = useLocalizedData()
+  const reduceMotion = useReducedMotion()
   const headingColor = useColorModeValue('gray.800', 'white')
   const textColor = useColorModeValue('gray.600', 'gray.400')
   const bg = useColorModeValue('gray.50', 'gray.900')
   const accentBg = useColorModeValue('blue.50', 'blue.900')
+  const borderColor = useColorModeValue('gray.200', 'gray.700')
+  const cardBg = useColorModeValue('white', 'gray.800')
+  const accentText = useColorModeValue('cyan.700', 'cyan.300')
+  const heroIntro = siteConfig.heroIntro
+  const avatarSrc = i18n.language?.toLowerCase().startsWith('zh') ? avatar : 'avatar-en.svg'
 
   return (
     <Box
@@ -122,17 +130,17 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
 
             <HStack
               spacing={[1, 2]}
-              mb={[2, 3, 4]}
+              mb={[1, 2, 2]}
               justify={['center', 'center', 'flex-start']}
-              flexWrap="wrap"
+              flexWrap="nowrap"
               w="full"
             >
               <Text color="yellow.400" fontSize={["xs", "sm"]}>$</Text>
               <Text fontSize={["xs", "sm"]} color={useColorModeValue('gray.600', 'gray.400')}>{t('hero.sometimesI')}</Text>
               <Box h={["18px", "20px", "24px"]} overflow="hidden">
                 <MotionBox
-                  animate={{ y: [0, -18, -36, -54, -72, -90, 0] }}
-                  transition={{
+                  animate={reduceMotion ? { y: 0 } : { y: [0, -18, -36, -54, -72, -90, 0] }}
+                  transition={reduceMotion ? { duration: 0 } : {
                     duration: 8,
                     times: [0, 0.15, 0.3, 0.45, 0.6, 0.75, 0.9],
                     repeat: Infinity,
@@ -147,6 +155,7 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
                       fontWeight="bold"
                       fontSize={["xs", "sm"]}
                       fontFamily="mono"
+                      whiteSpace="nowrap"
                     >
                       {text}
                     </Text>
@@ -155,6 +164,56 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
               </Box>
             </HStack>
 
+            {/* Positioning: who I am, what I am looking for, and proof points */}
+            {heroIntro && (
+              <VStack align={['center', 'center', 'flex-start']} spacing={2.5} w="full" mb={[1, 2, 2]}>
+                <Flex
+                  w="full"
+                  gap={[1.5, 2]}
+                  flexWrap="wrap"
+                  justify={['center', 'center', 'flex-start']}
+                  align="center"
+                >
+                  {heroIntro.status && (
+                    <HStack spacing={1.5}>
+                      <DynamicIcon name="FaGraduationCap" boxSize={3.5} color={accentText} />
+                      <Text fontSize={["xs", "sm"]} color={headingColor} fontWeight="medium">{heroIntro.status}</Text>
+                    </HStack>
+                  )}
+                  {heroIntro.status && heroIntro.focus && (
+                    <Text color={textColor} opacity={0.4} display={["none", "none", "inline"]}>|</Text>
+                  )}
+                  {heroIntro.focus && (
+                    <HStack spacing={1.5}>
+                      <DynamicIcon name="FaArrowRight" boxSize={3} color={accentText} />
+                      <Text fontSize={["xs", "sm"]} color={accentText} fontWeight="medium">{heroIntro.focus}</Text>
+                    </HStack>
+                  )}
+                </Flex>
+                {heroIntro.metrics && heroIntro.metrics.length > 0 && (
+                  <SimpleGrid columns={[2, 2, 4]} spacing={2} w="full">
+                    {heroIntro.metrics.map((metric) => (
+                      <HStack
+                        key={metric.label}
+                        spacing={2}
+                        px={2.5}
+                        py={1.5}
+                        border="1px solid"
+                        borderColor={borderColor}
+                        borderRadius="sm"
+                        bg={cardBg}
+                        align="center"
+                      >
+                        <Text fontSize={["sm", "md"]} fontFamily="mono" fontWeight="bold" color={accentText} lineHeight="short" whiteSpace="nowrap">
+                          {metric.value}
+                        </Text>
+                        <Text fontSize="2xs" color={textColor} lineHeight="short">{metric.label}</Text>
+                      </HStack>
+                    ))}
+                  </SimpleGrid>
+                )}
+              </VStack>
+            )}
 
             <Box w="full" borderTop="1px dashed" borderColor={useColorModeValue('gray.200', 'gray.700')} />
 
@@ -180,7 +239,12 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
                             )}
                             <VStack align="start" spacing={0} flex={1}>
                               <Text fontSize={["xs", "sm"]} fontWeight="medium" lineHeight="short" color={headingColor}>{item.lab}</Text>
-                              <Text fontSize="2xs" color={textColor} lineHeight="short" noOfLines={2}>
+                              {(item.role || item.period) && (
+                                <Text fontSize="2xs" color={textColor} lineHeight="short" noOfLines={2}>
+                                  {[item.role, item.period].filter(Boolean).join(' · ')}
+                                </Text>
+                              )}
+                              <Text fontSize="2xs" color={textColor} lineHeight="short" noOfLines={2} opacity={0.85}>
                                 {item.advisor ? `w/ ${item.advisor}` : item.focus}
                               </Text>
                             </VStack>
@@ -253,7 +317,7 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
           >
             <VStack spacing={[2, 3]}>
               <Image
-                src={withBase(`images/${avatar}`)}
+                src={withBase(`images/${avatarSrc}`)}
                 alt={title}
                 borderRadius="xl"
                 boxSize={["150px", "180px", "220px"]}

@@ -9,6 +9,7 @@ month: June
 status: accepted
 keywords: [持续学习, 混合专家, 参数高效微调, 频谱专家, 动态一致性投影]
 links:
+  paper: "https://openaccess.thecvf.com/content/CVPR2026/papers/Yin_Spectral_Mixture-of-Experts_for_Continual_Learning_CVPR_2026_paper.pdf"
   code: "https://github.com/ouycc/Spectral_MoE"
 specialBadges: ["First Author"]
 isFirstAuthor: true

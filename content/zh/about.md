@@ -32,4 +32,4 @@ journeyPhases:
     tags: ["大模型数据", "后训练"]
 ---
 
-尹晨，安徽大学人工智能学院计算机科学与技术硕士（2027 届），研究方向为大模型 Agent、后训练与评测。目前在字节跳动 AI 数据与安全部门 Seed Model-Foundation Model 业务线担任数据技术实习生；此前曾在北京智源人工智能研究院系统智能研究组、中国电信人工智能研究院（TeleAI）星辰通用 AI 实验室与长鑫存储 AI 部门实习。工作覆盖从数据、训练到评测的完整闭环：治理与合成 Agent 轨迹，基于 Megatron-LM、VERL、vLLM、FSDP 与 Ray 开展 LoRA / 全参数 SFT 与 GRPO，并设计沙盒化评测集，把 BadCase 归因转化为下一轮数据与 Agent 框架迭代。以第一作者在 CVPR 2026 发表论文 “Spectral Mixture-of-Experts for Continual Learning”，另在 PRCV 2025 与 CCBR 2025（Oral）发表论文。
+尹晨，安徽大学人工智能学院计算机科学与技术硕士（2027 届），研究方向为大模型 Agent、后训练与评测。目前在字节跳动 AI 数据与安全部门 Seed Model-Foundation Model 业务线担任数据技术实习生；此前曾在北京智源人工智能研究院系统智能研究组、中国电信人工智能研究院（TeleAI）星辰通用 AI 实验室与长鑫存储 AI 部门实习。工作覆盖从数据、训练到评测的完整闭环：治理与合成 Agent 轨迹，基于 Megatron-LM、VERL、vLLM、FSDP 与 Ray 开展 LoRA / 全参数 SFT 与 GRPO，并设计沙盒化评测集，把 BadCase 归因转化为下一轮数据与 Agent 框架迭代。以第一作者在 CVPR 2026 发表论文 “Spectral Mixture-of-Experts for Continual Learning”，另在 PRCV 2025 与 CCBR 2025（Oral）发表论文。当前聚焦工具调用 Agent 的后训练与评测；2027 年毕业，求职方向为大模型算法。

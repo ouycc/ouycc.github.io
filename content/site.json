@@ -4,7 +4,7 @@
   "template": "terminal",
   "components": {},
   "sections": [
-    "hero", "bio", "newsDisplay", "selectedPublications",
+    "hero", "bio", "newsDisplay", "selectedPublications", "selectedProjects",
     "journey", "skills", "accomplishments", "contact", "footer"
   ],
 
@@ -17,34 +17,45 @@
     "authorVariants": ["Chen Yin", "Yin Chen", "Chen Yin et al.", "尹晨"]
   },
 
-  "title": "Chen Yin — LLM Algorithm Engineer",
-  "tagline": "LLM algorithm engineer working on agents, post-training, and evaluation — turning trajectories into training signal and bad cases into the next iteration.",
+  "title": "Chen Yin — M.Sc. Student (Class of 2027) · LLM Agents, Post-training & Evaluation",
+  "tagline": "Master's student (Class of 2027) working on LLM agents, post-training, and evaluation — turning trajectories into training signal and bad cases into the next iteration.",
   "avatar": "avatar.svg",
+
+  "heroIntro": {
+    "status": "M.Sc. in Computer Science and Technology · Anhui University · Class of 2027",
+    "focus": "Target roles: LLM Agents · Post-training · Evaluation",
+    "metrics": [
+      { "value": "CVPR 2026", "label": "First-author paper" },
+      { "value": "3", "label": "First-author papers (CVPR · PRCV · CCBR Oral)" },
+      { "value": "Top 3", "label": "FIE2026 Fine-Tuning Track" },
+      { "value": "4", "label": "Industry research internships" }
+    ]
+  },
 
   "terminal": {
     "username": "ouycc",
     "rotatingSubtitles": [
-      "post-train LLM agents with SFT & GRPO",
-      "scale reinforcement learning with GRPO",
-      "design sandboxed evaluation suites",
-      "curate and synthesize agent trajectories",
-      "trace bad cases to their root causes",
-      "research spectral mixture-of-experts"
+      "post-train LLM agents",
+      "run GRPO reinforcement learning",
+      "design sandboxed evaluations",
+      "curate agent trajectories",
+      "trace bad-case root causes",
+      "research spectral MoE"
     ],
     "skills": [
-      { "name": "Python", "icon": "FaCode" },
-      { "name": "PyTorch", "icon": "FaBrain" },
-      { "name": "HuggingFace", "icon": "FaHeart" },
-      { "name": "LoRA / Full SFT", "icon": "FaCodeBranch" },
-      { "name": "GRPO", "icon": "FaChartBar" },
-      { "name": "Megatron-LM", "icon": "FaProjectDiagram" },
-      { "name": "VERL · vLLM", "icon": "FaRocket" },
-      { "name": "FSDP · Ray", "icon": "FaBolt" },
-      { "name": "Agent / Tool Calling", "icon": "FaRobot" },
-      { "name": "MCP · FastMCP", "icon": "FaTerminal" },
-      { "name": "RAG · Hybrid Search", "icon": "FaDatabase" },
-      { "name": "LLM-as-Judge", "icon": "FaStar" },
-      { "name": "Docker Sandbox", "icon": "FaFolder" }
+      { "name": "Python", "icon": "FaCode", "group": "core" },
+      { "name": "PyTorch", "icon": "FaBrain", "group": "core" },
+      { "name": "HuggingFace", "icon": "FaHeart", "group": "core" },
+      { "name": "LoRA / Full SFT", "icon": "FaCodeBranch", "group": "train" },
+      { "name": "GRPO", "icon": "FaChartBar", "group": "train" },
+      { "name": "Megatron-LM", "icon": "FaProjectDiagram", "group": "train" },
+      { "name": "VERL · vLLM", "icon": "FaRocket", "group": "train" },
+      { "name": "FSDP · Ray", "icon": "FaBolt", "group": "train" },
+      { "name": "Agent / Tool Calling", "icon": "FaRobot", "group": "agent" },
+      { "name": "MCP · FastMCP", "icon": "FaTerminal", "group": "agent" },
+      { "name": "RAG · Hybrid Search", "icon": "FaDatabase", "group": "agent" },
+      { "name": "LLM-as-Judge", "icon": "FaStar", "group": "agent" },
+      { "name": "Docker Sandbox", "icon": "FaFolder", "group": "agent" }
     ],
     "timezone": "Asia/Shanghai"
   },
@@ -58,6 +69,7 @@
 
   "social": {
     "github": "https://github.com/ouycc",
+    "cv": "/resume.pdf",
     "linkedin": "",
     "medium": "",
     "googleScholar": "",
@@ -84,6 +96,7 @@
 
   "heroSocialIcons": [
     { "platform": "github", "icon": "FaGithub", "label": "GitHub", "color": "#88c0d0" },
+    { "platform": "cv", "icon": "FaFileAlt", "label": "CV / Resume", "color": "#a3be8c" },
     { "platform": "email", "icon": "FaEnvelope", "label": "Email", "color": "#ebcb8b" }
   ],
 
