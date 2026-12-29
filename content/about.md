@@ -25,7 +25,7 @@ journeyPhases:
     org: "Beijing Academy of Artificial Intelligence (BAAI) · System Intelligence Group"
     description: "Research and engineering practice on LLM agents within the System Intelligence Group."
     tags: ["Agents"]
-  - period: "2026.10 – Present"
+  - period: "2026.10.28 – Present"
     title: "Data Technology Intern"
     org: "ByteDance · AI Data & Security · Seed Model-Foundation Model"
     description: "Working on LLM data and post-training within the Seed Model-Foundation Model business line."

@@ -25,7 +25,7 @@ journeyPhases:
     org: "北京智源人工智能研究院 · 系统智能研究组"
     description: "在系统智能研究组开展 Agent 方向的研究与工程实践。"
     tags: ["Agent"]
-  - period: "2026.10 – 至今"
+  - period: "2026.10.28 – 至今"
     title: "数据技术实习生"
     org: "字节跳动 · AI 数据与安全 · Seed Model-Foundation Model"
     description: "在 Seed Model-Foundation Model 业务线开展大模型数据与后训练相关工作。"
