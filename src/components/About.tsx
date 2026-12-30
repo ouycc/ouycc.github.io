@@ -1,4 +1,4 @@
-import { Box, VStack, Flex, Heading, Badge, Container, useColorModeValue } from '@chakra-ui/react'
+import { Box, VStack, Badge, Container } from '@chakra-ui/react'
 import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { institutionLogos } from '../data'
@@ -6,6 +6,7 @@ import { useLocalizedData } from '@/hooks/useLocalizedData'
 import { useSlot } from '@/templates/context'
 import { DEFAULT_SECTIONS } from '@/templates/slots'
 import type { SlotName } from '@/templates/slots'
+import SectionHeading from './SectionHeading'
 
 const researchLogos = institutionLogos
 const universityLogos = institutionLogos
@@ -13,7 +14,6 @@ const universityLogos = institutionLogos
 function About() {
   const { t } = useTranslation()
   const { research, experience, news, siteConfig } = useLocalizedData()
-  const lineColor = useColorModeValue('gray.200', 'gray.700')
 
   const cfg = siteConfig as Record<string, unknown>
   const sectionOrder = (cfg.sections as string[] | undefined) ?? DEFAULT_SECTIONS
@@ -60,12 +60,12 @@ function About() {
         return (
           <Box key={key} w="full">
             <Container maxW={["full", "full", "7xl"]} px={[2, 4, 8]}>
-              <Flex align="center" gap={3} mb={4}>
-                <Box h="2px" w="20px" bg="cyan.400" borderRadius="full" flexShrink={0} />
-                <Heading size="md" fontWeight="semibold">{t('about.recentUpdates')}</Heading>
-                <Badge colorScheme="green" variant="subtle" fontSize="2xs" fontFamily="mono">{t('about.news')}</Badge>
-                <Box flex="1" h="1px" bg={lineColor} />
-              </Flex>
+              <SectionHeading
+                command="tail -f news.log"
+                index={2}
+                title={t('about.recentUpdates')}
+                badge={<Badge colorScheme="green" variant="subtle" fontSize="2xs" fontFamily="mono">{t('about.news')}</Badge>}
+              />
               <NewsDisplay news={sortedNews} showHeader={false} />
             </Container>
           </Box>

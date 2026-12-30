@@ -1,7 +1,8 @@
-import { Box, Container, VStack, HStack, Text, Heading, Flex, Link, useColorModeValue } from '@chakra-ui/react'
+import { Box, Container, VStack, HStack, Text, Flex, Link, useColorModeValue } from '@chakra-ui/react'
 import { useTranslation } from 'react-i18next'
 import { useLocalizedData } from '@/hooks/useLocalizedData'
 import { withBase } from '@/utils/asset'
+import SectionHeading from '../SectionHeading'
 
 /** Parse **bold** markers in text */
 const renderBoldText = (text: string, color: string, boldColor: string) => {
@@ -30,11 +31,7 @@ const JourneySection: React.FC = () => {
   return (
     <Box w="full">
       <Container maxW={["full", "full", "7xl"]} px={[2, 4, 8]}>
-        <Flex align="center" gap={3} w="full" mb={4}>
-          <Box h="2px" w="20px" bg="cyan.400" borderRadius="full" flexShrink={0} />
-          <Heading size={["sm", "md"]} fontWeight="semibold">{t('about.myJourney')}</Heading>
-          <Box flex="1" h="1px" bg={lineColor} />
-        </Flex>
+        <SectionHeading command="git log --oneline" index={5} title={t('about.myJourney')} />
 
         <Box w="full" position="relative">
           <Box position="absolute" left={["7px", "7px", "7px"]} top="12px" bottom="12px" w="1px" bg={lineColor} />

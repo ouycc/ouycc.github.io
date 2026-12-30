@@ -1,7 +1,8 @@
-import { Box, Container, Heading, Flex, HStack, VStack, Text, useColorModeValue } from '@chakra-ui/react'
+import { Box, Container, Flex, HStack, VStack, Text, useColorModeValue } from '@chakra-ui/react'
 import { useTranslation } from 'react-i18next'
 import { useLocalizedData } from '@/hooks/useLocalizedData'
 import DynamicIcon from '../DynamicIcon'
+import SectionHeading from '../SectionHeading'
 
 type SkillItem = string | { name: string; icon?: string; category?: string; group?: string }
 
@@ -49,11 +50,7 @@ const SkillsSection: React.FC = () => {
   return (
     <Box w="full">
       <Container maxW={["full", "full", "7xl"]} px={[2, 4, 8]}>
-        <Flex align="center" gap={3} mb={4}>
-          <Box h="2px" w="20px" bg="cyan.400" borderRadius="full" flexShrink={0} />
-          <Heading size="md" fontWeight="semibold">{t('about.skills', 'Skills')}</Heading>
-          <Box flex="1" h="1px" bg={useColorModeValue('gray.200', 'gray.700')} />
-        </Flex>
+        <SectionHeading command="cat stack.yml" index={6} title={t('about.skills', 'Skills')} />
         {groups.length > 0 ? (
           <VStack align="stretch" spacing={2.5} w="full">
             {groups.map((group) => (

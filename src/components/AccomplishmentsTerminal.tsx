@@ -1,9 +1,10 @@
 import React from 'react'
-import { Box, VStack, HStack, Text, useColorModeValue, Flex, Popover, PopoverTrigger, PopoverContent, PopoverArrow, PopoverBody, Container, Heading } from '@chakra-ui/react'
+import { Box, VStack, HStack, Text, useColorModeValue, Flex, Popover, PopoverTrigger, PopoverContent, PopoverArrow, PopoverBody, Container } from '@chakra-ui/react'
 import { useTranslation } from 'react-i18next'
 import DynamicIcon from './DynamicIcon'
 import type { Award } from '../types'
 import { useLocalizedData } from '@/hooks/useLocalizedData'
+import SectionHeading from './SectionHeading'
 
 const iconFor = (a: Award): string => {
   if (a.kind === 'grant') return 'FaCoins'
@@ -117,7 +118,7 @@ const AccomplishmentsTerminal: React.FC = () => {
   const { awards } = useLocalizedData()
   return (
     <Container maxW={["full", "full", "7xl"]} px={[2, 4, 8]}>
-      <Heading size={["sm", "md"]} mb={3}>{t('about.awardsAndHonors')}</Heading>
+      <SectionHeading command="cat awards.log" index={7} title={t('about.awardsAndHonors')} />
       <Text fontSize="xs" color={useColorModeValue('gray.500', 'gray.400')} mb={4}>
         {awards.length} {t('about.awardsSpanning')} {new Set(awards.map(a => a.kind)).size} {t('about.categories')}
       </Text>

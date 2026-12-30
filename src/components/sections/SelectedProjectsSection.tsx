@@ -1,9 +1,10 @@
-import { Box, Container, Flex, Heading, HStack, Link, SimpleGrid, Text, useColorMode, useColorModeValue } from '@chakra-ui/react'
+import { Box, Container, HStack, Link, SimpleGrid, Text, useColorMode, useColorModeValue } from '@chakra-ui/react'
 import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useLocalizedData } from '@/hooks/useLocalizedData'
 import { buildCategoryThemes } from '@/config/theme'
 import DynamicIcon from '../DynamicIcon'
+import SectionHeading from '../SectionHeading'
 import { withBase } from '@/utils/asset'
 import type { ProjectItem } from '@/types'
 
@@ -35,6 +36,7 @@ const SelectedProjectsSection: React.FC = () => {
   const tagBg = useColorModeValue('gray.100', 'gray.800')
   const tagColor = useColorModeValue('gray.700', 'gray.300')
   const linkColor = useColorModeValue('gray.500', 'gray.400')
+  const indexColor = useColorModeValue('gray.400', 'gray.600')
 
   const selected = useMemo(
     () =>
@@ -58,13 +60,9 @@ const SelectedProjectsSection: React.FC = () => {
   return (
     <Box w="full">
       <Container maxW={["full", "full", "7xl"]} px={[2, 4, 8]}>
-        <Flex align="center" gap={3} mb={[3, 4]}>
-          <Box h="2px" w="20px" bg="cyan.400" borderRadius="full" flexShrink={0} />
-          <Heading size="md" fontWeight="semibold">{t('about.selectedProjects')}</Heading>
-          <Box flex="1" h="1px" bg={borderColor} />
-        </Flex>
+        <SectionHeading command="ls projects/" index={4} title={t('about.selectedProjects')} />
         <SimpleGrid columns={[1, 1, 2]} spacing={[3, 4]}>
-          {selected.map((project) => {
+          {selected.map((project, idx) => {
             const projectTheme = theme[project.category]
             const roleKey = project.role ? ROLE_KEY[project.role] : undefined
             const roleColor = ROLE_COLOR[project.role || 'independent']?.(isDark) ?? projectTheme.color
@@ -82,8 +80,42 @@ const SelectedProjectsSection: React.FC = () => {
                 borderRadius="md"
                 display="flex"
                 flexDirection="column"
+                position="relative"
                 transition="all 0.2s"
                 _hover={{ borderColor: projectTheme.border, transform: 'translateY(-2px)' }}
+                sx={{
+                  '&::before': {
+                    content: '""',
+                    position: 'absolute',
+                    top: '-1px',
+                    left: '-1px',
+                    w: '10px',
+                    h: '10px',
+                    borderTop: '2px solid',
+                    borderLeft: '2px solid',
+                    borderColor: projectTheme.color,
+                    borderTopLeftRadius: '5px',
+                    opacity: 0,
+                    transition: 'opacity 0.18s',
+                  },
+                  '&::after': {
+                    content: '""',
+                    position: 'absolute',
+                    bottom: '-1px',
+                    right: '-1px',
+                    w: '10px',
+                    h: '10px',
+                    borderBottom: '2px solid',
+                    borderRight: '2px solid',
+                    borderColor: projectTheme.color,
+                    borderBottomRightRadius: '5px',
+                    opacity: 0,
+                    transition: 'opacity 0.18s',
+                  },
+                  '&:hover::before': { opacity: 1 },
+                  '&:hover::after': { opacity: 1 },
+                  '&:hover .card-arrow': { opacity: 1, transform: 'translate(0, 0)' },
+                }}
               >
                 <HStack spacing={2} mb={2} flexWrap="wrap">
                   <Box h="2px" w="14px" bg={projectTheme.color} borderRadius="full" />
@@ -98,12 +130,29 @@ const SelectedProjectsSection: React.FC = () => {
                       </Text>
                     </>
                   )}
-                  <Text fontSize="2xs" fontFamily="mono" color={textColor} ml="auto" flexShrink={0}>
+                  <Text fontSize="2xs" fontFamily="mono" color={indexColor} ml="auto" flexShrink={0} letterSpacing="wide">
+                    #{String(idx + 1).padStart(2, '0')}
+                  </Text>
+                  <Text fontSize="2xs" fontFamily="mono" color={textColor} flexShrink={0}>
                     {fmtDate(project.date)}
                   </Text>
                 </HStack>
                 <Text fontSize={['sm', 'sm', 'md']} fontWeight="semibold" lineHeight="tall" color={headingColor} mb={1}>
                   {project.title}
+                  <Box
+                    as="span"
+                    aria-hidden="true"
+                    className="card-arrow"
+                    display="inline-block"
+                    ml={1.5}
+                    color={projectTheme.color}
+                    fontSize="xs"
+                    opacity={0}
+                    transform="translate(-2px, 2px)"
+                    transition="all 0.18s"
+                  >
+                    ↗
+                  </Box>
                 </Text>
                 {project.badge && (
                   <Text fontSize="xs" fontFamily="mono" color={projectTheme.color} fontWeight="semibold" mb={1.5}>

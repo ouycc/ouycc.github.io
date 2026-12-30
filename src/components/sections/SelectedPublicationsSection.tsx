@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next'
 import { selectedPublicationIds } from '@/site.config'
 import { useLocalizedData } from '@/hooks/useLocalizedData'
 import DynamicIcon from '../DynamicIcon'
+import SectionHeading from '../SectionHeading'
 import { withBase } from '@/utils/asset'
 
 const PubLink = ({ href, icon, label }: { href: string; icon: string; label: string }) => (
@@ -23,33 +24,122 @@ const PubLink = ({ href, icon, label }: { href: string; icon: string; label: str
   </Link>
 )
 
-const PublicationCard = ({ pub }: { pub: any }) => {
+const PublicationCard = ({ pub, index }: { pub: any; index: number }) => {
   const { t } = useTranslation()
   const { isOpen: isAbstractOpen, onToggle: onToggleAbstract } = useDisclosure()
   const { isOpen: isImageOpen, onOpen: onImageOpen, onClose: onImageClose } = useDisclosure()
   const borderColor = useColorModeValue('gray.200', 'gray.700')
+  const figureMeta = useColorModeValue('gray.400', 'gray.500')
+  const cornerColor = useColorModeValue('cyan.600', 'cyan.400')
+  const prefix = String(index).padStart(2, '0')
+  const venueLabel = pub.venue && String(pub.year) && pub.venue.includes(String(pub.year)) ? pub.venue : `${pub.venue} ${pub.year}`
 
   return (
-    <Box p={[4, 5, 6]} bg={useColorModeValue('white', 'gray.800')} borderRadius="md" border="1px solid" borderColor={borderColor} transition="all 0.2s" _hover={{ borderColor: useColorModeValue('cyan.300', 'cyan.600') }}>
+    <Box
+      position="relative"
+      p={[4, 5, 6]}
+      bg={useColorModeValue('white', 'gray.800')}
+      borderRadius="md"
+      border="1px solid"
+      borderColor={borderColor}
+      transition="all 0.2s"
+      _hover={{ borderColor: useColorModeValue('cyan.300', 'cyan.600'), transform: 'translateY(-2px)' }}
+      sx={{
+        '&::before': {
+          content: '""',
+          position: 'absolute',
+          top: '-1px',
+          left: '-1px',
+          w: '10px',
+          h: '10px',
+          borderTop: '2px solid',
+          borderLeft: '2px solid',
+          borderColor: cornerColor,
+          borderTopLeftRadius: '5px',
+          opacity: 0,
+          transition: 'opacity 0.18s',
+        },
+        '&::after': {
+          content: '""',
+          position: 'absolute',
+          bottom: '-1px',
+          right: '-1px',
+          w: '10px',
+          h: '10px',
+          borderBottom: '2px solid',
+          borderRight: '2px solid',
+          borderColor: cornerColor,
+          borderBottomRightRadius: '5px',
+          opacity: 0,
+          transition: 'opacity 0.18s',
+        },
+        '&:hover::before': { opacity: 1 },
+        '&:hover::after': { opacity: 1 },
+        '&:hover .card-arrow': { opacity: 1, transform: 'translate(0, 0)' },
+      }}
+    >
       <Flex direction={["column", "column", "row"]} gap={[4, 4, 6]} align="stretch">
         {pub.featuredImage && (
-          <Box flexShrink={0} w={["full", "full", "300px"]} minH={["200px", "220px", "auto"]}
-            role="button" tabIndex={0} onClick={onImageOpen}
-            onKeyDown={(e: React.KeyboardEvent) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onImageOpen() } }}
-            cursor="zoom-in" overflow="hidden" borderRadius="sm"
-          >
-            <Image src={withBase(pub.featuredImage)} alt={pub.title} w="full" h="full" objectFit="contain" bg={useColorModeValue('gray.50', 'gray.900')} p={1} transition="transform 0.3s" _hover={{ transform: 'scale(1.03)' }} />
+          <Box flexShrink={0} w={["full", "full", "300px"]}>
+            <Box
+              position="relative"
+              role="button"
+              tabIndex={0}
+              onClick={onImageOpen}
+              onKeyDown={(e: React.KeyboardEvent) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onImageOpen() } }}
+              cursor="zoom-in"
+              overflow="hidden"
+              borderRadius="10px"
+              border="1px solid"
+              borderColor={borderColor}
+              bg={useColorModeValue('gray.50', 'gray.900')}
+              p={1.5}
+              transition="border-color 0.18s"
+              _hover={{ borderColor: 'cyan.500' }}
+            >
+              <Image
+                src={withBase(pub.featuredImage)}
+                alt={pub.title}
+                w="full"
+                h="auto"
+                display="block"
+                objectFit="contain"
+                transition="transform 0.3s"
+                _hover={{ transform: 'scale(1.025)' }}
+              />
+            </Box>
+            <Flex justify="space-between" align="center" mt={1.5} px={0.5} fontFamily="mono" fontSize="2xs" color={figureMeta} letterSpacing="wide">
+              <Text>fig. {prefix}</Text>
+              <Text>{venueLabel}</Text>
+            </Flex>
           </Box>
         )}
         <VStack align="start" spacing={2.5} flex={1} justify="center">
           <HStack spacing={2} flexWrap="wrap" align="center">
             <Box h="2px" w="16px" bg="cyan.400" borderRadius="full" />
             <Text fontSize="xs" fontFamily="mono" color="cyan.400" fontWeight="semibold" letterSpacing="wide" textTransform="uppercase">
-              {pub.venue && String(pub.year) && pub.venue.includes(String(pub.year)) ? pub.venue : `${pub.venue} ${pub.year}`}
+              {venueLabel}
             </Text>
             {pub.venueType && <Text fontSize="2xs" color={useColorModeValue('gray.400', 'gray.500')} fontFamily="mono">/ {pub.venueType}</Text>}
+            <Text fontSize="2xs" color={figureMeta} fontFamily="mono" ml="auto" letterSpacing="wide">P.{prefix}</Text>
           </HStack>
-          <Heading size="sm" lineHeight="tall" fontWeight="semibold" color={useColorModeValue('gray.800', 'gray.100')}>{pub.title}</Heading>
+          <Heading size="sm" lineHeight="tall" fontWeight="semibold" color={useColorModeValue('gray.800', 'gray.100')}>
+            {pub.title}
+            <Box
+              as="span"
+              aria-hidden="true"
+              className="card-arrow"
+              display="inline-block"
+              ml={1.5}
+              color="cyan.400"
+              fontSize="xs"
+              opacity={0}
+              transform="translate(-2px, 2px)"
+              transition="all 0.18s"
+            >
+              ↗
+            </Box>
+          </Heading>
           <VStack align="start" spacing={1.5} w="full">
             <Text fontSize="xs" color={useColorModeValue('gray.500', 'gray.400')} lineHeight="base" noOfLines={2}>
               {pub.authors.map((author: string, idx: number) => {
@@ -137,14 +227,10 @@ const SelectedPublicationsSection: React.FC = () => {
   return (
     <Box w="full">
       <Container maxW={["full", "full", "7xl"]} px={[2, 4, 8]}>
-        <Flex align="center" gap={3} mb={[3, 4]}>
-          <Box h="2px" w="20px" bg="cyan.400" borderRadius="full" flexShrink={0} />
-          <Heading size="md" fontWeight="semibold">{t('about.selectedPublications')}</Heading>
-          <Box flex="1" h="1px" bg={useColorModeValue('gray.200', 'gray.700')} />
-        </Flex>
+        <SectionHeading command="ls papers/" index={3} title={t('about.selectedPublications')} />
         <VStack spacing={[4, 5, 6]} align="stretch">
-          {selectedPubs.map((pub) => (
-            <PublicationCard key={pub.id} pub={pub} />
+          {selectedPubs.map((pub, i) => (
+            <PublicationCard key={pub.id} pub={pub} index={i + 1} />
           ))}
           <Box textAlign="center" pt={2}>
             <Link href={withBase('/publications')} _hover={{ textDecoration: 'none' }}>

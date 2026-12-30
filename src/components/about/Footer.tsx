@@ -53,6 +53,12 @@ const Footer: React.FC = () => {
             </Link>
           </HStack>
 
+          <Text fontFamily="mono" fontSize={["2xs", "xs"]} color={textColor} letterSpacing="wide">
+            <Box as="span" color={useColorModeValue('cyan.700', 'cyan.400')} mr={1.5} fontWeight="bold">$</Box>
+            exit 0
+            <Box as="span" color={useColorModeValue('gray.400', 'gray.500')} ml={2}># see you</Box>
+          </Text>
+
           <Text
             fontSize={["2xs", "xs"]}
             color={textColor}

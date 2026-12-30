@@ -127,6 +127,17 @@ const HeroSection = ({ title, avatar, research = [], researchLogos = {}, educati
                 >
                   {siteOwner.name.display}
                 </MotionText>
+                <Box
+                  as="span"
+                  aria-hidden="true"
+                  className="hero-cursor"
+                  display="inline-block"
+                  w="0.55em"
+                  h="1em"
+                  bg={accentColor}
+                  borderRadius="1px"
+                  flexShrink={0}
+                />
               </MotionText>
             </MotionText>
 
